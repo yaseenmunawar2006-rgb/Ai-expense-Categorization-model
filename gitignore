@@ -1,0 +1,49 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Data files (may contain private financial information)
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.sqlite
+*.db
+
+# Generated machine-learning artifacts and outputs
+*.joblib
+*.pkl
+*.pickle
+test_predictions_output.csv
+categorized_expenses_output.csv
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+tmp/
+
+# Operating system files
+.DS_Store
+Thumbs.db
